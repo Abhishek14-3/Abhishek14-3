@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Abhishek S S — Building systems you can trust</title>
+<desc id="desc">A dark technical dossier header with animated orbital nodes, grid lines and a terminal-inspired introduction.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1115"/><stop offset=".58" stop-color="#111d20"/><stop offset="1" stop-color="#182a27"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#a7f36b"/><stop offset="1" stop-color="#43d6b3"/>
+  </linearGradient>
+  <radialGradient id="glow">
+    <stop offset="0" stop-color="#5de0b6" stop-opacity=".19"/><stop offset="1" stop-color="#5de0b6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#d8eee5" stroke-opacity=".065" stroke-width="1"/>
+  </pattern>
+  <filter id="soft"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+<circle cx="1010" cy="160" r="210" fill="url(#glow)" filter="url(#soft)"/>
+<path d="M0 292H1200" stroke="#b9d8ca" stroke-opacity=".16"/>
+<path d="M44 34H1156" stroke="#b9d8ca" stroke-opacity=".18"/>
+<g font-family="monospace" font-size="13" fill="#8fa99d" letter-spacing="2">
+  <text x="48" y="25">FIELD NOTES / 001</text>
+  <text x="1150" y="25" text-anchor="end">BANGALORE, IN  ·  EST. 2027</text>
+</g>
+<g font-family="monospace" font-size="15" fill="#a7f36b">
+  <text x="58" y="91">&gt; abhishek.build(ideas)</text>
+  <circle cx="275" cy="86" r="4" fill="#a7f36b">
+    <animate attributeName="opacity" values="1;.2;1" dur="1.3s" repeatCount="indefinite"/>
+  </circle>
+</g>
+<text x="54" y="164" fill="#f0f5ef" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Building systems</text>
+<text x="54" y="229" fill="url(#accent)" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" letter-spacing="-2">you can trust.</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#a9bbb2">
+  <text x="58" y="270">Computer Science  /  AI + Blockchain  /  Full-stack</text>
+</g>
+<g transform="translate(930 166)" fill="none" stroke="url(#accent)" stroke-width="2">
+  <circle r="105" stroke-opacity=".22" stroke-dasharray="4 8"/>
+  <circle r="76" stroke-opacity=".42"/>
+  <ellipse rx="105" ry="38" transform="rotate(-34)" stroke-opacity=".5"/>
+  <ellipse rx="105" ry="38" transform="rotate(52)" stroke-opacity=".35"/>
+  <circle r="24" fill="#152722" stroke="#a7f36b"/>
+  <path d="M-10 -8L-2 0L-10 8M2 -8L10 0L2 8" stroke="#a7f36b" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="0" cy="-105" r="6" fill="#a7f36b" stroke="none">
+    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="76" cy="0" r="5" fill="#43d6b3" stroke="none">
+    <animate attributeName="r" values="4;7;4" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="-65" cy="60" r="4" fill="#a7f36b" stroke="none"/>
+</g>
+<g font-family="monospace" font-size="12" fill="#78958a" letter-spacing="1.5">
+  <text x="48" y="330">IDEA → ENGINEER → VERIFY → SHIP</text>
+  <text x="1152" y="330" text-anchor="end">MVJCE / CSE / 2027</text>
+</g>
+</svg>
