@@ -59,7 +59,7 @@ Hospital records usually sit in one central database that can be breached or alt
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Hyperledger](https://img.shields.io/badge/Hyperledger%20Fabric-2F3134?style=flat-square&logo=hyperledger&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-🔗 [View repo](TODO_EHR_REPO_LINK)
+🔗 [View repo](https://github.com/Abhishek14-3/EHR_System)
 
 </details>
 
@@ -76,7 +76,7 @@ Pulls health and fitness claims out of text or transcripts, checks them against 
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Chrome](https://img.shields.io/badge/Chrome%20Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
-🔗 [View repo](TODO_DEINFLUENCE_REPO_LINK)
+🔗 [View repo](https://github.com/Abhishek14-3/deinfluense)
 
 </details>
 
@@ -131,17 +131,4 @@ A gentle space for emotional well-being: mood tracking, CBT-based journaling (*S
 [LinkedIn](https://www.linkedin.com/in/abhishek-hassan)
 
 </div>
-<!--
-**Abhishek14-3/Abhishek14-3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
