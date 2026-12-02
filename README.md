@@ -1,134 +1,163 @@
 <div align="center">
 
-<img src="header.svg" alt="Abhishek: Turning ideas into working code" width="100%"/>
+<img src="assets/header.svg" alt="Abhishek S S — Building systems you can trust" width="100%">
+
+<br>
 
 **B.E. Computer Science & Engineering · MVJCE, Bangalore · Class of 2027**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-abhishek--hassan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-hassan)
-![Open to](https://img.shields.io/badge/Open%20to-Internships%20%26%20Collabs-40e0be?style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-hassan)
+[![Open to](https://img.shields.io/badge/OPEN_TO-Internships_%2F_Collaborations-a7f36b?style=flat-square&labelColor=182a27)](https://www.linkedin.com/in/abhishek-hassan)
 
 </div>
 
 ---
 
-## 🧭 The thread through my work
+### 01 / THE ENGINEERING THREAD
 
-I build software around one question: **can you trust it?**
+I’m interested in the point where **useful ideas become dependable systems** — products that make information easier to verify, decisions easier to make, and complex workflows easier to use.
 
 ```mermaid
 flowchart LR
-    Q(["Can you trust it?"]):::q
-    Q --> R["Records<br/>EHR · AcademiChain"]
-    Q --> C["Claims<br/>De-Influence"]
-    Q --> M["Money<br/>Wander Wallet"]
-    Q --> T["Text & Wellbeing<br/>KeyLens · Healing Hub"]
-    classDef q fill:#40e0be,stroke:#0b1020,color:#0b1020,font-weight:bold
+    A(["TRUST"]):::core
+    A --> B["01 / Records<br/>AcademiChain · EHR"]
+    A --> C["02 / Evidence<br/>De-Influence"]
+    A --> D["03 / Money<br/>Wander Wallet"]
+    A --> E["04 / Language<br/>KeyLens"]
+    A --> F["05 / Wellbeing<br/>Healing Hub"]
+    classDef core fill:#a7f36b,stroke:#a7f36b,color:#0b1115,font-weight:bold
+    classDef default fill:#14221f,stroke:#42685a,color:#e8f1eb
 ```
 
 ---
 
-## 🚀 Projects (click to expand)
+### 02 / SELECTED BUILDS
 
 <details>
-<summary><b>🎓 AcademiChain</b> — tamper-proof academic credentials</summary>
-<br/>
+<summary><strong>01 — AcademiChain</strong> &nbsp; / &nbsp; Verifiable academic credentials</summary>
 
-Issues W3C-style Verifiable Credentials using DIDs, signed JSON VCs and an on-chain anchoring contract, so a degree can be verified in seconds and a fake one can't pass.
+A credential verification workflow designed to make academic records portable and tamper-evident.
 
-- **University portal:** generate an issuer DID, issue signed credentials, anchor the hash on-chain
-- **Student wallet:** import, export and present credentials (JSON/QR), with selective disclosure
-- **Employer verifier:** checks signatures and revocation and shows VALID / REVOKED / INVALID
-- **Smart contract:** `DIDRegistry.sol` to register, anchor, revoke and query
+- **Issuer portal:** create an issuer DID, issue signed credentials and anchor hashes on-chain.
+- **Student wallet:** import, export and present JSON/QR credentials with selective disclosure.
+- **Employer verifier:** validate signatures and revocation status with clear VALID / REVOKED / INVALID outcomes.
+- **Contract layer:** `DIDRegistry.sol` handles registration, anchoring, revocation and lookup.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white) ![Hardhat](https://img.shields.io/badge/Hardhat-FFF100?style=flat-square&logoColor=black)
+`React` · `Node.js` · `Solidity` · `Hardhat`
 
-🔗 [View repo](https://github.com/Abhishek14-3/AcademiChain)
+[↗ Explore repository](https://github.com/Abhishek14-3/AcademiChain)
 
 </details>
 
 <details>
-<summary><b>🏥 EHR System</b> — blockchain + ML health records</summary>
-<br/>
+<summary><strong>02 — HealthChain AI EHR</strong> &nbsp; / &nbsp; Permissioned health records + ML</summary>
 
-Hospital records usually sit in one central database that can be breached or altered. This platform keeps them on a blockchain, shares them only with authorized doctors, and adds ML-based disease risk prediction.
+A healthcare platform combining controlled record access, tamper-evident storage and machine-learning-based risk prediction.
 
-- **Patient portal:** upload records, view history, get AI disease prediction, download reports
-- **Doctor portal:** access authorized records, upload prescriptions
-- **Blockchain:** Hyperledger Fabric with Go chaincode for immutable records and smart contracts
-- **ML:** risk prediction, analytics, preprocessing and model evaluation
+- **Patient portal:** upload records, review history, view predictions and download reports.
+- **Doctor portal:** access authorized records and upload prescriptions.
+- **Blockchain layer:** Hyperledger Fabric and Go chaincode for access control and immutable record events.
+- **ML layer:** preprocessing, risk prediction, analytics and model evaluation.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Hyperledger](https://img.shields.io/badge/Hyperledger%20Fabric-2F3134?style=flat-square&logo=hyperledger&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+`Python` · `FastAPI` · `Go` · `Hyperledger Fabric` · `scikit-learn`
 
-🔗 [View repo](https://github.com/Abhishek14-3/EHR_System)
-
-</details>
-
-<details>
-<summary><b>🔬 De-Influence</b> — fact-checks health claims from influencers</summary>
-<br/>
-
-Pulls health and fitness claims out of text or transcripts, checks them against PubMed and Semantic Scholar, and returns a verdict: *Strong Support, Mixed Evidence, Contradicted, Insufficient Evidence* or *No Health Claim*.
-
-- **Web app:** React + Vite + TypeScript with a glassmorphism UI
-- **Chrome extension (MV3):** adds a "Check Claim" button inside YouTube Shorts
-- **Supabase Edge Function:** serverless LLM analysis with result caching
-- **Local Node server:** run and test the whole pipeline offline
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Chrome](https://img.shields.io/badge/Chrome%20Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
-
-🔗 [View repo](https://github.com/Abhishek14-3/deinfluense)
+_Repository link to be added._
 
 </details>
 
 <details>
-<summary><b>💸 Wander Wallet</b> — group travel budget & expense companion</summary>
-<br/>
+<summary><strong>03 — De-Influence</strong> &nbsp; / &nbsp; Evidence checks for health claims</summary>
 
-A group trip planner where the numbers always add up: zero-drift minor-unit math, greedy debt simplification (fewer payments to settle up), an AI "Group CFO", and interactive maps.
+Extracts health and fitness claims from text or transcripts, checks research sources, and presents an evidence-based verdict.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+- Retrieves supporting research from PubMed and Semantic Scholar.
+- Returns verdicts such as Strong Support, Mixed Evidence, Contradicted, Insufficient Evidence or No Health Claim.
+- **Web app:** React, Vite and TypeScript.
+- **Browser workflow:** Manifest V3 Chrome extension adds a “Check Claim” action to YouTube Shorts.
+- **Backend:** Supabase Edge Function for LLM analysis and result caching, with a local Node server for offline testing.
 
-🔗 [View project](https://github.com/Abhishek14-3/Collegeprojects/blob/main/02-wander-wallet-travel-planner)
+`React` · `TypeScript` · `Supabase` · `Chrome Extension`
 
-</details>
-
-<details>
-<summary><b>🔑 KeyLens</b> — NLP keyword extractor</summary>
-<br/>
-
-Upload a document and get its keywords and key-phrases using TF-IDF, RAKE, TextRank and a custom hybrid algorithm, so you can compare methods side by side.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-
-🔗 [View project](https://github.com/Abhishek14-3/Collegeprojects/blob/main/01-keylens-keyword-extractor)
+_Repository link to be added._
 
 </details>
 
 <details>
-<summary><b>🌿 Healing Hub</b> — mental wellness companion</summary>
-<br/>
+<summary><strong>04 — Wander Wallet</strong> &nbsp; / &nbsp; Group travel budget + settlement ledger</summary>
 
-A gentle space for emotional well-being: mood tracking, CBT-based journaling (*Soul Scribbles*), cycle tracking (*Luna*), guided breathing, a gratitude garden, weekly insights, a therapist finder, and an AI companion named Sage.
+A budget-first group travel companion built around transparent shared expenses and simpler settlements.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+- Tracks group budgets and individual contributions.
+- Uses minor-unit arithmetic to avoid rounding drift.
+- Simplifies debts into fewer settlement payments.
+- Includes an AI “Group CFO” and interactive maps.
 
-🔗 [View repo](https://github.com/Abhishek14-3/healing)
+`Next.js` · `TypeScript` · `Tailwind CSS` · `Prisma` · `Leaflet`
+
+[↗ Explore project](https://github.com/Abhishek14-3/Collegeprojects/tree/main/02-wander-wallet-travel-planner)
+
+</details>
+
+<details>
+<summary><strong>05 — KeyLens</strong> &nbsp; / &nbsp; NLP keyword extraction workbench</summary>
+
+Upload a document and compare keyword and key-phrase extraction methods side by side.
+
+- Implements TF-IDF, RAKE, TextRank and a custom hybrid approach.
+- FastAPI backend with a React + Vite interface.
+
+`Python` · `FastAPI` · `React` · `Vite`
+
+[↗ Explore project](https://github.com/Abhishek14-3/Collegeprojects/tree/main/01-keylens-keyword-extractor)
+
+</details>
+
+<details>
+<summary><strong>06 — Healing Hub</strong> &nbsp; / &nbsp; Mental wellness companion</summary>
+
+A calm digital space for emotional well-being, with mood tracking, CBT-inspired journaling (“Soul Scribbles”), guided breathing, a gratitude garden, weekly insights, therapist discovery and an AI companion named Sage.
+
+`React` · `TypeScript` · `Supabase` · `Tailwind CSS`
+
+[↗ Explore repository](https://github.com/Abhishek14-3/healing)
 
 </details>
 
 ---
 
-## 🛠 Toolbox
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-
----
+### 03 / THE TOOLKIT
 
 <div align="center">
 
-**Got an idea that needs building?** Let's talk →
-[LinkedIn](https://www.linkedin.com/in/abhishek-hassan)
+**LANGUAGES**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-182a27?style=flat-square&logo=typescript&logoColor=a7f36b)
+![Python](https://img.shields.io/badge/Python-182a27?style=flat-square&logo=python&logoColor=a7f36b)
+![JavaScript](https://img.shields.io/badge/JavaScript-182a27?style=flat-square&logo=javascript&logoColor=a7f36b)
+![Go](https://img.shields.io/badge/Go-182a27?style=flat-square&logo=go&logoColor=a7f36b)
+![Solidity](https://img.shields.io/badge/Solidity-182a27?style=flat-square&logo=solidity&logoColor=a7f36b)
+
+**FRAMEWORKS & PLATFORMS**
+
+![React](https://img.shields.io/badge/React-182a27?style=flat-square&logo=react&logoColor=a7f36b)
+![Next.js](https://img.shields.io/badge/Next.js-182a27?style=flat-square&logo=nextdotjs&logoColor=a7f36b)
+![Node.js](https://img.shields.io/badge/Node.js-182a27?style=flat-square&logo=nodedotjs&logoColor=a7f36b)
+![FastAPI](https://img.shields.io/badge/FastAPI-182a27?style=flat-square&logo=fastapi&logoColor=a7f36b)
+![Tailwind](https://img.shields.io/badge/Tailwind-182a27?style=flat-square&logo=tailwindcss&logoColor=a7f36b)
+![Supabase](https://img.shields.io/badge/Supabase-182a27?style=flat-square&logo=supabase&logoColor=a7f36b)
+![Prisma](https://img.shields.io/badge/Prisma-182a27?style=flat-square&logo=prisma&logoColor=a7f36b)
+![Hyperledger](https://img.shields.io/badge/Hyperledger_Fabric-182a27?style=flat-square&logo=hyperledger&logoColor=a7f36b)
 
 </div>
 
+---
+
+### 04 / ELSEWHERE
+
+<div align="center">
+
+**Have a thoughtful problem to solve? I’d love to build something useful.**
+
+[LinkedIn ↗](https://www.linkedin.com/in/abhishek-hassan) &nbsp; · &nbsp; [GitHub ↗](https://github.com/Abhishek14-3)
+
+</div>
