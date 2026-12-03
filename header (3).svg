@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Abhishek — Turning ideas into working code</title>
+<desc id="desc">A dark technical archive banner with jade accents, a terminal prompt, and an orbital code symbol.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1115"/><stop offset="1" stop-color="#172923"/></linearGradient>
+ <linearGradient id="jade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a7f36b"/><stop offset="1" stop-color="#40e0be"/></linearGradient>
+ <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#d8eee5" stroke-opacity=".06"/></pattern>
+ <radialGradient id="halo"><stop offset="0" stop-color="#40e0be" stop-opacity=".22"/><stop offset="1" stop-color="#40e0be" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+<circle cx="950" cy="170" r="230" fill="url(#halo)"/>
+<path d="M44 42H1156M44 306H1156" stroke="#a8c8b9" stroke-opacity=".2"/>
+<g font-family="monospace" font-size="12" fill="#91a99d" letter-spacing="2">
+ <text x="48" y="29">ENGINEERING LOG / 001</text><text x="1150" y="29" text-anchor="end">BANGALORE · INDIA</text>
+</g>
+<text x="56" y="92" font-family="monospace" font-size="15" fill="#a7f36b">&gt; abhishek.build(ideas)<tspan fill="#40e0be">_</tspan></text>
+<text x="52" y="168" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" letter-spacing="-2" fill="#f1f5f0">Turning ideas into</text>
+<text x="52" y="232" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" letter-spacing="-2" fill="url(#jade)">working code.</text>
+<text x="56" y="276" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#a8bbb1">Computer Science  /  Blockchain  /  AI  /  Full-stack</text>
+<g transform="translate(950 175)" fill="none" stroke="url(#jade)" stroke-width="2">
+ <circle r="105" stroke-opacity=".25" stroke-dasharray="3 8"/>
+ <circle r="76" stroke-opacity=".5"/>
+ <ellipse rx="105" ry="38" transform="rotate(-35)" stroke-opacity=".55"/>
+ <ellipse rx="105" ry="38" transform="rotate(55)" stroke-opacity=".35"/>
+ <circle r="25" fill="#14231e" stroke="#a7f36b"/>
+ <path d="M-10 -9L-2 0L-10 9M2 -9L10 0L2 9" stroke="#a7f36b" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle r="5" fill="#a7f36b" stroke="none"><animateMotion dur="8s" repeatCount="indefinite" path="M0 -105 A105 105 0 1 1 -0.1 -105"/></circle>
+ <circle cx="76" cy="0" r="5" fill="#40e0be" stroke="none"><animate attributeName="r" values="4;7;4" dur="2.2s" repeatCount="indefinite"/></circle>
+</g>
+<g font-family="monospace" font-size="12" fill="#78958a" letter-spacing="1.5">
+ <text x="48" y="338">IDEA → ENGINEER → VERIFY → SHIP</text><text x="1152" y="338" text-anchor="end">MVJCE / CSE / 2027</text>
+</g>
+</svg>
