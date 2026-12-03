@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Abhishek S S — Building systems you can trust" width="100%">
+<img src="header(2).svg" alt="Abhishek S S — Building systems you can trust" width="100%">
 
 <br>
 
