@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Abhishek: Turning ideas into working code" width="100%"/>
+<img src="header (3).svg" alt="Abhishek: Turning ideas into working code" width="100%"/>
 
 **B.E. Computer Science & Engineering · MVJCE, Bangalore · Class of 2027**
 
